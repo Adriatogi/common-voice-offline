@@ -93,6 +93,13 @@ npm install
 npm run dev
 ```
 
+## Offline conversation tests
+
+With Python 3.12 and the dependencies from `requirements.txt` installed, run
+`python -m unittest discover -v` from the repository root. The tests route
+synthetic messages through the bot's handlers. They need no credentials,
+database or network connection.
+
 ## Deployment
 
 ### Bot → Railway (~$5/month)
